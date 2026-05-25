@@ -1,0 +1,362 @@
+
+ .logo{
+      width: 40px;
+      height: 40px;
+}
+hr {
+  border: none;
+  height: 3px;
+  background-color: #141414; }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;/*Hace que el ancho y alto de un elemento incluyan el padding y el borde, evitando que el tamaño se “expanda” inesperadamente.*/
+      scroll-behavior: smooth;/*Hace que el desplazamiento (scroll) en la página sea suave en lugar de instantáneo.(cuando se usan los enlaces de anclaje)*/
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #0d0d0d;
+      color: #f5f5f5;
+    }
+/* menu */
+
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: #111;
+      color: white;
+      padding: 15px 20px;
+      display: flex;/*sirve para alinear y distribuir elementos en una sola dirección*/
+      justify-content: space-between;/*coloca los elementos separados entre sí ocupando todo el ancho disponible.*/
+      align-items: center;
+      z-index: 1000;/*que tan encima de un elemento esta*/
+      border-bottom: 1px solid #222;
+    }
+
+    nav a {
+      color: #f5f5f5;
+      text-decoration: none;
+      margin: 0 10px;
+      padding: 6px 10px;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      background: gold;
+      color: black;
+    }
+/* cierre del menu */
+
+    section {
+      min-height: 100vh;
+      padding: 140px 40px 60px;/*Se usa para dar espacio interno, 
+                                evitar choque con el header y mejorar la separación visual entre secciones. */
+      display: flex;
+      flex-direction: column;/*hace que los elementos dentro de un contenedor flex se acomoden en columna 
+                             (uno debajo del otro) en lugar de en fila. */
+      justify-content: flex-start;/* alinea los elementos flex al inicio del eje principal 
+      (arriba en columnas o a la izquierda en filas). */
+    }
+
+    #inicio { background: #101010; }
+    #mv { background: #141414; }
+    #servicios { background: #0f0f0f; }
+    #galeria { background: #141414; }
+    #contacto { background: #1a1a1a; }
+
+ /* seccion 1-inicio */
+    .inicio-title {
+      font-size: 92px;
+      text-align: center;
+      color: gold;
+      letter-spacing: 4px;
+      margin-bottom: 10px;
+      font-weight: 800;
+      text-transform: uppercase;
+      text-shadow:
+        0 2px 0 #7a4a00,
+        0 0 15px rgba(255, 170, 0, 0.6),
+        0 0 35px rgba(255, 120, 0, 0.4);
+    }
+
+    .inicio-slogan {
+      text-align: center;
+      font-size: 24px;
+      color: #e0e0e0;
+      margin-bottom: 30px;
+      font-style: italic;
+      letter-spacing: 1px;
+    }
+
+    .inicio-text {
+      max-width: 920px;
+      margin: 0 auto;
+      text-align: center;
+      font-size: 19px;
+      line-height: 2;
+      color: #cfcfcf;
+    }
+
+    .section-title {
+      font-size: 38px;
+      text-align: center;
+      margin-bottom: 30px;
+      color: #f5f5f5;
+    }
+ /* seccion 2-misión/visión */
+    .mv-grid {
+      display: flex;
+      gap: 40px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .mv-card {
+      width: 560px;
+      min-height: 380px;
+      background: #1c1c1c;
+      border: 1px solid #2a2a2a;
+      border-radius: 15px;
+      padding: 40px;
+      transition: 0.3s;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.5);/*agrega una sombra alrededor de un elemento.*/
+    }
+
+    .mv-card:hover {
+      transform: scale(1.05);
+      border-color: gold;
+    }
+
+    .mv-card h3 {
+      color: gold;
+      margin-bottom: 15px;
+      font-size: 30px;
+    }
+
+    .mv-card p {
+      line-height: 1.8;
+      color: #ddd;
+      font-size: 16px;
+    }
+ /* seccion 3-servicios */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+    }
+
+    .service-card {
+      background: #1b1b1b;
+      border: 1px solid #2a2a2a;
+      border-radius: 12px;
+      padding: 28px;
+      min-height: 230px;
+      transition: 0.3s;
+    }
+
+    .service-card:hover {
+      transform: scale(1.05);
+      border-color: gold;
+    }
+
+    .service-card h4 {
+      color: gold;
+      margin-bottom: 10px;
+      font-size: 20px;
+    }
+
+    .service-card p {
+      color: #ddd;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+    /* seccion 4-Galería */
+
+    .galeria-grid {
+      display: grid;/*convierte un elemento en una cuadrícula*/
+      grid-template-columns: repeat(2, 1fr); /*cuántas columnas tendrá una cuadrícula y cómo se reparte el espacio.(fr es la segumda columna)*/
+      gap: 25px;  /*espacio de los elementos dentro de un contenedor*/
+    }
+
+    .galeria-card {
+      background: #1b1b1b;
+      border: 1px solid #2a2a2a;
+      border-radius: 12px;
+      padding: 28px;
+      min-height: 340px;
+      transition: 0.3s;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.5);/*agrega una sombra alrededor de un elemento.*/
+    }
+
+    .galeria-card:hover {
+      transform: scale(1.05);
+      border-color: gold;
+    }
+
+    .galeria-card h4 {
+      color: gold;
+      margin-bottom: 10px;
+      font-size: 20px;
+    }
+
+    .galeria-card p {
+      color: #ddd;
+      font-size: 14px;
+      line-height: 1.6; /*separación entre líneas de texto(creo que era una sangria).*/
+    }
+    .galeria-image {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      margin-top: 15px;
+    }
+
+    /* seccion 5-contacto */
+    .contact-box {
+      max-width: 800px;
+      margin: auto;
+      background: linear-gradient(145deg, #1a1a1a, #111);
+      padding: 40px;
+      border-radius: 18px;
+      border: 1px solid #2a2a2a;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+      transition: 0.3s;
+    }
+
+    .contact-box h2 {
+      color: gold;
+      text-align: center;
+      margin-bottom: 15px;
+      font-size: 32px;
+    }
+
+    .contact-box p {
+      text-align: center;
+      color: #d0d0d0;
+      line-height: 1.7;
+      font-size: 15px;
+    }
+
+    .contact-box:hover {
+      transform: scale(1.05);
+      border-color: gold;
+    }
+    .contact-info {
+      margin-top: 25px;
+      display: grid;
+      gap: 12px;            /*espacio de los elementos dentro de un contenedor*/
+      text-align: center;
+    }
+
+    .contact-info span { /*span texto pequeño, pero con display: block lo conviertes en un elemento en bloque para separarlo en líneas.*/
+      display: block;
+      color: #f5f5f5;
+    }
+
+     /*footer */
+.footer {
+  background: #0a0a0a;
+  border-top: 1px solid #222;
+  padding: 60px 20px;
+  text-align: center;
+  color: #f5f5f5;
+}
+
+.footer-content {
+  max-width: 900px;
+  margin: auto;
+}
+
+.footer-title {
+  font-size: 28px;
+  color: gold;
+  margin-bottom: 10px;
+  letter-spacing: 2px; /*espacio entre caracteres*/
+}
+
+.footer-text {
+  font-size: 15px;
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+
+.footer-info {
+  margin: 20px 0;
+  font-size: 14px;
+  color: #aaa;
+  display: grid;
+  gap: 6px;
+}
+
+.footer-copy {
+  margin-top: 25px;
+  font-size: 13px;
+  color: #666;
+}
+ /* cierre del footer */
+    /* Sistema responsivo */
+
+    @media (max-width: 1024px) {
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .mv-card {
+        width: 100%;
+      }
+
+      .inicio-title {
+        font-size: 65px;
+      }
+      .galeria-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      section {
+        padding: 120px 20px 60px;
+      }
+
+      .inicio-title {
+        font-size: 48px;
+      }
+
+      .inicio-slogan {
+        font-size: 18px;
+      }
+
+      .inicio-text {
+        font-size: 16px;
+      }
+
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+      .galeria-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .inicio-title {
+        font-size: 36px;
+      }
+
+      .section-title {
+        font-size: 26px;
+      }
+
+      .mv-card {
+        padding: 25px;
+      }
+    }
